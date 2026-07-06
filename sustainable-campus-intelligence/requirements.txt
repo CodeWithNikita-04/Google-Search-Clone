@@ -1,0 +1,38 @@
+# Sustainable Campus Intelligence Platform
+# Python 3.10+ required
+
+# Web Framework
+streamlit==1.35.0
+
+# LangChain core and integrations
+langchain==0.2.5
+langchain-community==0.2.5
+langchain-openai==0.1.13
+langchain-chroma==0.1.2
+
+# Vector Store
+chromadb==0.5.3
+
+# PDF Processing
+pypdf==4.2.0
+
+# Embeddings
+sentence-transformers==3.0.1
+
+# OpenAI client
+openai==1.35.3
+
+# Environment management
+python-dotenv==1.0.1
+
+# Data processing
+numpy==1.26.4
+pandas==2.2.2
+
+# Utility
+tiktoken==0.7.0
+tenacity==8.3.0
+pydantic==2.7.4
+
+# Logging
+loguru==0.7.2
